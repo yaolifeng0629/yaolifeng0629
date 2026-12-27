@@ -26,22 +26,22 @@
         <a href="https://yaolifeng.com/other/wechat.webp"><img width="26" height="26" src="/assets/wechat.png" alt="wechat"/></a> ：<a href="https://yaolifeng.com/other/wechat.webp">immtalks</a>
     </div>
     <div>
-        <a href="https://yaolifeng.com"><img width="26" height="26" src="/assets/Immerse-light.svg" alt="wechat"/></a> ：<a href="https://yaolifeng.com">Immerse | 姚利锋（个人网站）</a>
+        <a href="https://yaolifeng.com"><img width="26" height="26" style="border-radius: 4px;" src="/assets/avatar.png" alt="wechat"/></a> ：<a href="https://yaolifeng.com">Immerse | 姚利锋（个人网站）</a>
     </div>
     <div>
         <a href="https://yaolifeng.com/other/wx_public_account.webp"><img width="26" height="26" src="/assets/official.svg" alt="wechat"/></a> ：<a href="https://yaolifeng.com/other/wx_public_account.webp">沉浸式趣谈 | immtalk</a>
     </div>
     <div>
        <a href="https://www.xiaohongshu.com/user/profile/607a61870000000001008765">
-       <img width="26" src="/assets/xhs.svg"/></a> ：<a href="https://www.xiaohongshu.com/user/profile/607a61870000000001008765" >Immerse</a>
+       <img width="26" src="/assets/xhs.svg"/></a> ：<a href="https://www.xiaohongshu.com/user/profile/607a61870000000001008765" >@Immerse</a>
     </div>
     <div>
-    <a href="https://twitter.com/Immerse_code"> <img width="26" src="/assets/twitter.svg"/></a> ：<a href="https://twitter.com/Immerse_code">Immerse_code</a>
+    <a href="https://twitter.com/Immerse_code"> <img width="26" style="border-radius: 4px;" src="/assets/x.jpg"/></a> ：<a href="https://twitter.com/Immerse_code">@Immerse_code</a>
     </div>
     <div>
     <div>
        <a href="https://okjk.co/DplbUc">
-       <img width="26" src="/assets/okjk.png"/></a> ：<a href="https://okjk.co/DplbUc" >Immerse_出海</a>
+       <img width="26" src="/assets/okjk.png"/></a> ：<a href="https://okjk.co/DplbUc" >@Immerse_出海</a>
     </div>
     <div>
        <a href="https://mail.google.com/mail/u/0/#inbox?compose=new">
